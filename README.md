@@ -1,7 +1,8 @@
-# EXPERIMENT--01-ALP-FOR-8086
-Name :
-Roll no 
-Date of experiment :
+# EXPERIMENT--01-ALP-FOR FUNDAMENTAL ARITHMETIC AND LOGICAL OPERATIONS-8086
+
+### Name : SANTHOSH V
+### Reg no : 212224230252 
+### Date of experiment : 12-10-2026
 
 
 
@@ -76,30 +77,61 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 
 ## Programs for arithmetic  operations
+```
+org 100h
+mov ax,1020h
+mov bx,2465h
+add ax,bx  
+mov [1000h],ax
+mov cx,7abch
+mov dx,5600h
+sub ax,dx
+mov [1002h],ax 
+mul bx
+mov [1004h], ax
+div cx
+mov [1006h],ax
+ret
+```
 
-## Addition  of 8 bit ALP 
 
 
 
-## Output  
+
+## Output :
+
+<img width="1070" height="878" alt="image" src="https://github.com/user-attachments/assets/33fedc0b-f835-4e68-a629-af1a7b63c6d2" />
+
  
-## Subtraction   of 8 bit numbers  ALP 
- 
-## Output  
-## Multiplication alp 
- ## Output  
+##  Programs for Logical  operations
+```
+org 100h
+MOV AX,5002h;
+AND BX,1222h;
+MOV [1000H],AX;
+MOV AX,0B36H;
+MOV BX,0A41H;
+OR AX,BX;
+MOV [1002H],AX;
+NOT AX;
+MOV [1004H],AX;
+XOR AX,BX;
+MOV [1006H],AX;
+RET
+```
+
+## Output :
 
 
-## Division alp 
+<img width="1136" height="817" alt="image" src="https://github.com/user-attachments/assets/8b312365-8659-421a-a6be-06601d8e1b2d" />
 
-## Output  
 
 
 ## Result :
  
 
 
-
+Thus the execution of ALP on fundamental arithmetic and logical operation has been performed successfully.
 
 
 
